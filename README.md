@@ -43,7 +43,7 @@ ________________________________________________________________________________
    - Roles: Wazuh Manager, Indexer, Dashboard
    - Network: Internal Network
 
-![SOC Homelab Diagram](https://github.com/Majin-Kilane/SOC-Homelab-Wazuh/blob/main/SOC-Homelab-Wazuh.jpg?raw=true)
+![SOC Homelab Diagram]([https://github.com/Majin-Kilane/SOC-Homelab-Wazuh/blob/main/SOC-Homelab-Wazuh.jpg?raw=true](https://github.com/Majin-Kilane/SOC-Homelab-Wazuh/blob/main/SOC%20Homelab%20Network%20Diagram.png?raw=true))
 
 All assets reside on the same internal VirtualBox network to ensure secure, authenticated log collection.
 _____________________________________________________________________________________
